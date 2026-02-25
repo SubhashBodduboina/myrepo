@@ -5,5 +5,5 @@ def is_prime(n):
                 return "not prime"
             return "prime"
     return "not prime"
-num=int(input("enter a number :"))
-print(is_prime(num))
+number=int(input("enter a number :"))
+print(is_prime(number))
